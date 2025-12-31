@@ -48,6 +48,3 @@ Proyek ini dikembangkan oleh:
 ## 🔐 Akun Demo
 * **Admin Username:** (Bebas)
 * **Admin Password:** `Admin123`
-
----
-*Dibuat pada tahun 2023 - Universitas Brawijaya*
